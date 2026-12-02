@@ -4,8 +4,6 @@ weight: 1
 description: Software developers, designers, product owners or business analysts. Integrate your software with Customs Declarations.
 ---
 
-# Customs Declarations end-to-end service guide
-
 This guide explains how you can integrate your software with our APIs to complete a customs declaration.
 
 It shows how the APIs fit into various end-to-end user journeys. It is also intended to help software developers, designers, product owners or business analysts understand how your software needs to interact with HMRC systems.
